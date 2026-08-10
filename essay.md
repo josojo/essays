@@ -6,7 +6,7 @@ This is perhaps the most important starting point for any discussion about meani
 
 For others, meaning is found in beauty, mastery, and expression. This can mean art, music, writing, philosophy, sport, craftsmanship, or any of the countless domains in which humans train themselves to become better. A person may devote their life to becoming an excellent pianist, athlete, painter, teacher, dancer, climber, mathematician, or cook. In these cases, meaning is not only found in the final achievement, but also in the process of becoming: the discipline, the struggle, the refinement, and the joy of mastering something deeply human.
 
-But there is also another large source of meaning: work.
+And there is also another large source of meaning: work.
 
 For many people, a job is not merely a way to earn money. It is a way to contribute. It gives structure to life, connects the individual to society, and creates the feeling that one’s efforts matter. Some people find meaning in keeping society functioning: growing food, building houses, caring for the sick, teaching children, repairing machines, managing systems, or solving everyday problems. Others go even further. They do not only want to maintain humanity at its current level; they want to advance it. They want to contribute to science, technology, medicine, culture, institutions, or civilization itself. The goal is to understand the universe and get to a point of future enlightment. Nowbody knows exactly what the future enlightment moment could potentially even, but for example a enlightment be the real insight about the purpose of life.
 
